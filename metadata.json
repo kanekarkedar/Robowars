@@ -1,0 +1,5 @@
+{
+  "name": "RoboWars",
+  "description": "A bot battle simulator with customizable weapons and stats.",
+  "requestFramePermissions": []
+}
